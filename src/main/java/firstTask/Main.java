@@ -1,12 +1,12 @@
-package org.example;
+package firstTask;
 
 public class Main {
     public static void main(String[] args) {
 
         User object1 = new User(); // ობიექტი შეიქმნა, რადგან მეთოდები არასტატიკურია
         object1.setUsername("maiko");
-        object1.setPassword("pasiko1234");
-        object1.setAge(25);
+        object1.setPassword("paso1234");
+        object1.setAge(31);
         object1.validateUser();
 
         User object2 = new User();

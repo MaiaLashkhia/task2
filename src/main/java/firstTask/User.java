@@ -1,4 +1,4 @@
-package org.example;
+package firstTask;
 
 public class User {
 
